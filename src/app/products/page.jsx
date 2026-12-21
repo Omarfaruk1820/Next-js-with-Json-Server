@@ -10,7 +10,7 @@ const Products = async () => {
   console.log("here show the product data");
   return (
     <div>
-      <h1 className="text-3xl">Here show the product details</h1>
+      <h1 className="text-3xl">Here show the product details{products.length}</h1>
 
       <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-10">
         {products.map((item) => (
