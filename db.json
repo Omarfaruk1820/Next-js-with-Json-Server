@@ -1,0 +1,83 @@
+
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 15 Pro",
+      "category": "Electronics",
+      "brand": "Apple",
+      "price": 999,
+      "discount": 10,
+      "stock": 25,
+      "rating": 4.8,
+      "description": "Apple iPhone 15 Pro with A17 Pro chip, 256GB storage, and advanced camera system.",
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500",
+      "isAvailable": true
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24 Ultra",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "price": 1199,
+      "discount": 15,
+      "stock": 18,
+      "rating": 4.9,
+      "description": "Samsung Galaxy S24 Ultra with a powerful processor, S Pen, and 200MP camera.",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500",
+      "isAvailable": true
+    },
+    {
+      "id": "3",
+      "name": "MacBook Air M3",
+      "category": "Laptop",
+      "brand": "Apple",
+      "price": 1299,
+      "discount": 5,
+      "stock": 12,
+      "rating": 4.7,
+      "description": "Apple MacBook Air M3 with 16GB RAM, 512GB SSD, and Retina display.",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500",
+      "isAvailable": true
+    },
+    {
+      "id": "4",
+      "name": "Sony WH-1000XM5",
+      "category": "Accessories",
+      "brand": "Sony",
+      "price": 399,
+      "discount": 12,
+      "stock": 30,
+      "rating": 4.6,
+      "description": "Wireless headphones with industry-leading noise cancellation and premium sound quality.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+      "isAvailable": true
+    },
+    {
+      "id": "5",
+      "name": "Apple Watch Series 9",
+      "category": "Wearables",
+      "brand": "Apple",
+      "price": 429,
+      "discount": 8,
+      "stock": 20,
+      "rating": 4.5,
+      "description": "Apple Watch Series 9 with fitness tracking, heart rate monitoring, and GPS.",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500",
+      "isAvailable": true
+    },
+    {
+      "id": "6",
+      "name": "Nike Air Max 270",
+      "category": "Fashion",
+      "brand": "Nike",
+      "price": 150,
+      "discount": 10,
+      "stock": 40,
+      "rating": 4.4,
+      "description": "Nike Air Max 270 comfortable lifestyle sneakers with modern design.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "isAvailable": true
+    }
+  ]
+}

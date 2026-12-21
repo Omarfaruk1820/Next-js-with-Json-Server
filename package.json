@@ -1,0 +1,27 @@
+
+{
+  "name": "next-web-app-thrid",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "server": "json-server --watch db.json --port 5000"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "babel-plugin-react-compiler": "1.0.0",
+    "daisyui": "^5.8.3",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3"
+  }
+}
